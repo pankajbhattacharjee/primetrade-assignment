@@ -23,7 +23,7 @@ This project analyzes the relationship between Bitcoin market sentiment (Fear/Gr
 
 ## Deployment
 
-Live Report: (Vercel link here)
+Live Report: (https://primetrade-assignment-o3kh1f8tl-pankajbhattacharjees-projects.vercel.app)
 
 ## Author
 
